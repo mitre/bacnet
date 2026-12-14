@@ -14,7 +14,7 @@ The following table outlines MITRE ATT&CK for ICS Tactic coverage provided by th
 
 |[Discovery](#discovery-abilities)|[Collection](#collection-abilities)|[Impact](#impact-abilities)|[Inhibit Response Function](#inhibit-response-function-abilities)|
 |:--------------------------------|:----------------------------------|:--------------------------|:----------------------------------------------------------------|
-| Remote System Discovery             | Automated Collection       | Manipulation of Control | Device Restart/Shutdown   |  
+| Broadcast Discovery           | Automated Collection       | Manipulation of Control | Device Restart/Shutdown   |  
 | Remote System Information Discovery | Monitor Process State      |                         |                           |
 |                                     | Point & Tag Identification |                         |                           |
 
@@ -24,7 +24,7 @@ The following tables list each plugin ability by their corresponding tactic. A h
 #### Discovery Abilities
 | Name  | Tactic | Technique |  Technique ID |
 |:------|:-------|:----------|:--------------|
-| [BACnet Who-Is](#who-is)   | Discovery   | Remote System Discovery |  T0846    |
+| [BACnet Who-Is](#who-is)   | Discovery   | Broadcast Discovery | T0846.002 |
 | [BACnet Who-Has](#who-has) | Discovery | Remote System Information Discovery | T0888 |
 
 

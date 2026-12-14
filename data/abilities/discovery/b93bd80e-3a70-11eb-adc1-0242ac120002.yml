@@ -10,8 +10,8 @@
     The Who-Is service is used by a sending BACnet-user to determine the Device object identifier, the network address, or both, of other BACnet devices that share the same internetwork.
   tactic: discovery
   technique:
-    attack_id: T0846
-    name: Remote System Discovery
+    attack_id: T0846.002
+    name: Broadcast Discovery
   repeatable: True
   platforms:
     linux:
