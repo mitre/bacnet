@@ -2,7 +2,7 @@
 
 BACnet (Building and Control Network) Protocol Threat Emulation Tooling
 
-Mapped to MITRE ATT&CK® for ICS [v16](https://attack.mitre.org/resources/updates/updates-october-2024/)
+Mapped to MITRE ATT&CK® for ICS [v20](https://attack.mitre.org/resources/updates/updates-october-2026/)
 
 ## Overview
 The BACnet plugin provides **14** adversary emulation abilities specific to the
